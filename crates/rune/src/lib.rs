@@ -840,7 +840,7 @@ pub use rune_core::{
     DiagnosticSeverity, DiagnosticSubsystem, HourCycle, InputConversionMode, InputSource, MAX_DIAGNOSTIC_MESSAGE_BYTES, NetworkKind,
     NetworkStatus, Selector, SelectorInvalidator, Weekday, back_gesture, blend_mode,
     clear_diagnostic_hook, color, color_matrix, diagnostic, dirs, env, gradient, growth, hour_cycle,
-    input_source, latest, locale, machine, marks, network, on_diagnostic, prefs, process, selector, sync,
+    input_source, latest, locale, machine, marks, network, offline, on_diagnostic, prefs, process, selector, sync,
     tap_diagnostics, theme, time, tok, tracked,
 };
 #[cfg(feature = "full-runtime")]
